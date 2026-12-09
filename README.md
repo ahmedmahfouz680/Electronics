@@ -1,2 +1,2 @@
 # Electronics
-simple electronic circuit
+simple electronic piano with timer 555 circuit
